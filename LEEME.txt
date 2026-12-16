@@ -1,0 +1,3 @@
+Web del Restaurante Bodegón Juanito (La Laguna) · YRY
+- La carta se cambia en app.js (CARTA y VINOS): nombre y precio.
+- El horario en app.js (HORARIO).
